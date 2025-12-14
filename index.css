@@ -1,0 +1,391 @@
+body {
+   display: grid;
+   background-color: black;
+}
+
+.container {
+   gap: 10px;
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+}
+
+section {
+   gap: 5px;
+   padding: 10px;
+   background-color: rgb(220, 217, 217);
+   height: 200px;
+   width: 400px;
+   position: relative;
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+}
+
+.box1 div {
+   display: grid;
+}
+.box2{
+   gap: 5px;
+   grid-template-columns: repeat(6, 1fr);
+   display: grid;
+   grid-template-areas:'child1 child1 child1 child1 child4 child4'
+                       'child2 child2 child3 child3 child4 child4' ;
+}
+.box2 div{
+   display: grid;
+}
+.child1{
+   background-color: red;
+   grid-area: child1;
+}
+.child2{
+   background-color: rgb(6, 72, 6);
+   grid-area: child2;
+}
+.child3{
+   background-color: aqua;
+   grid-area: child3;
+}
+.child4{
+   background-color: orange;
+   grid-area: child4;
+}
+.box3{
+   gap: 5px;
+   grid-template-areas: 'child5 child5 child5 child5'
+                        'child6 child7 child7 child7'
+                        'child8 child8 child8 child8';
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+}
+.box3 div{
+   display: grid;
+}
+
+.child5{
+   background-color: orange;
+   grid-area: child5;
+}
+.child6{
+   background-color: rgb(36, 186, 245);
+   grid-area: child6;
+}
+.child7{
+   background-color: rgb(246, 5, 5);
+   grid-area: child7;
+}
+.child8{
+   background-color: aqua;
+   grid-area: child8;
+}
+.box4{
+   gap: 5px;
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   grid-template-areas: 'child9 child9 child10 child10'
+                        'child11 child12 child12 child12'
+                        'child13 child13 child13 child13';
+}
+.box4 div{
+   display: grid;
+}
+.child9{
+   grid-area: child9;
+   background-color:orangered ;
+}
+.child10{
+   grid-area: child10;
+   background-color: red;
+}
+.child11{
+   grid-area: child11;
+   background-color: green;
+}
+.child12{
+   grid-area: child12;
+   background-color: aqua;
+}
+.child13{
+   grid-area: child13;
+   background-color: orange;
+}
+.box5{
+   gap: 5px;
+   display: grid;
+   grid-template-columns: repeat(6, 1fr);
+   grid-template-areas: 'child14 child15 child16 child17 child18 child19'
+                        'child20 child21 child22 child23 child24 child25'
+                        'child26 child27 child28 child29 child30 child31';
+}
+.box5 div{
+   display: grid;
+}
+.child14{
+   grid-area: child14;
+   background-color: green;
+}
+.child15{
+   grid-area: child15;
+   background-color: orange;
+}
+.child16{
+   grid-area: child16;
+   background-color: green;
+}
+.child17{
+   grid-area: child17;
+   background-color: red;
+}
+.child18{
+   grid-area: child18;
+   background-color: aqua;
+}
+.child19{
+   grid-area: child19;
+   background-color: orange;
+}
+.child20{
+   background-color: rgb(241, 178, 61);
+   grid-area: child20;
+}
+.child21{
+   background-color: green;
+   grid-area: child21;
+}
+.child22{
+   background-color: orange;
+   grid-area: child22;
+}
+.child23{
+   background-color: aqua;
+   grid-area: child23;
+}
+.child24{
+   background-color: orange;
+   grid-area: child24;
+}
+.child25{
+   background-color: red;
+   grid-area: child25;
+}
+.child26{
+   background-color: green;
+   grid-area: child26;
+}
+.child27{
+   background-color: red;
+   grid-area: child27;
+}
+.child28{
+   grid-area: child28;
+   background-color: aqua;
+}
+.child29{
+   grid-area: child29;
+   background-color: orange;
+}
+.child30{
+   grid-area: child30;
+   background-color: green;
+}
+.child31{
+   grid-area: child31;
+   background-color: aqua;
+}
+.box6{
+   gap: 5px;
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   grid-template-areas: 'new1 new1 new2 new3'
+                        'new5 new6 new7 new8'
+                        'new9 new9 new10 new11'
+                        'new9 new9 new12 new13'
+                        'new14 new14 new14 new15';
+}
+.box6 div{
+   display: grid;
+}
+.new1{
+   grid-area: new1;
+   background-color:red ;
+}
+.new2{
+   grid-area: new2;
+   background-color: green;
+}
+.new3{
+   grid-area: new3;
+   background-color:aqua ;
+}
+.new4{
+   grid-area: new4;
+   background-color:orange ;
+}
+.new5{
+   grid-area: new5;
+   background-color:orangered ;
+}
+.new6{
+   grid-area: new6;
+   background-color:green ;
+}
+.new7{
+   grid-area: new7;
+   background-color:aqua ;
+}
+.new8{
+   grid-area: new8;
+   background-color:white ;
+}
+.new9{
+   grid-area: new9;
+   background-color:orange ;
+}
+.new10{
+   grid-area: new10;
+   background-color:aqua ;
+}
+.new11{
+   grid-area: new11;
+   background-color:red ;
+}
+.new12{
+   grid-area: new12;
+   background-color:green ;
+}
+.new13{
+   grid-area: new13;
+   background-color:white ;
+}
+.new14{
+   grid-area: new14;
+   background-color:aqua ;
+}
+.new15{
+   grid-area: new15;
+   background-color:orange ;
+}
+.box7{
+   gap: 5px;
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   grid-template-areas: 'new-child1 new-child2'
+                        'new-child3 new-child4'
+                        'new-child3 new-child4';
+}
+.box7 div{
+   display: grid;
+}
+.box7-child1{
+   grid-area: new-child1;
+   background-color: orangered;
+}
+.box7-child2{
+   grid-area: new-child2;
+   background-color: aqua;
+}
+.box7-child3{
+   grid-area: new-child3;
+   background-color:red;
+}
+.box7-child4{
+   gap: 5px;
+   padding: 5px;
+   grid-template-columns: repeat(2,1fr);
+   grid-template-areas: 'sub-child1 sub-child1'
+                        'sub-child2 sub-child3';
+   grid-area: new-child4;
+   background-color: green;
+}
+.box7-child4 div{
+   display: grid;
+}
+.sub-child1{
+   grid-area: sub-child1;
+   background-color: aqua;
+}
+.sub-child2{
+   grid-area: sub-child2;
+   background-color: rgb(1, 37, 1);
+}
+.sub-child3{
+   grid-area: sub-child3;
+   background-color: orange;
+}
+.box8{
+   gap: 5px;
+   display: grid;
+   grid-template-columns: repeat(5, 1fr);
+   grid-template-areas: 'small1 small2 small3 small4 small5'
+                        'small6 small7 small8 small8 small8'
+                        'small9 small9 small9 small9 small9';
+}
+.box8 div{
+   display: grid;
+}
+.small1{
+   grid-area: small1;
+   background-color: red;
+}
+.small2{
+   grid-area: small2;
+   background-color: orange;
+}
+.small3{
+   grid-area: small3;
+   background-color: aqua;
+}
+.small4{
+   grid-area: small4;
+   background-color: rgb(5, 131, 79);
+}
+.small5{
+   grid-area: small5;
+   background-color: green;
+}
+.small6{
+   grid-area: small6;
+   background-color: orange;
+}
+.small7{
+   grid-area: small7;
+   background-color: red;
+}
+.small8{
+   grid-area: small8;
+   background-color: orangered;
+}
+.small9{
+   grid-area: small9;
+   background-color: aqua;
+}
+.box9{
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 5px;
+   grid-template-areas: 'big1 big1 big1'
+                        'big2 big3 big3'
+                        'big2 big4 big5';
+}
+.box9 div{
+   display: grid;
+}
+.big1{
+   grid-area: big1;
+   background-color: orange;
+}
+.big2{
+   grid-area: big2;
+   background-color: green;
+}
+.big3{
+   grid-area: big3;
+   background-color: aqua;
+}
+.big4{
+   grid-area: big4;
+   background-color: red;
+}
+.big5{
+   grid-area: big5;
+   background-color: orange;
+}
